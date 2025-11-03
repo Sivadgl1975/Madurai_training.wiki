@@ -7,6 +7,12 @@
 
 ### deepagents is a Python package that implements these in a general purpose way so that you can easily create a Deep Agent for your application. For a full overview and quickstart of deepagents, the best resource is our [docs](https://docs.langchain.com/oss/python/deepagents/overview).
 
-### Acknowledgements: This project was primarily inspired by Claude Code, and initially was largely an attempt to see what made Claude Code general purpose, and make it even more so.
+### We're excited to introduce DeepAgents CLI for coding, research, and building agents with persistent memory. Now you can easily create and run custom DeepAgents directly from the terminal. It supports:
 
+### Read, write, and edit files in your project
+### Execute shell commands with human approval
+### Search the web for current information
+### Make HTTP requests to APIs
+### Learn and remember information across sessions
+### Plan tasks with visual todo lists
 
